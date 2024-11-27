@@ -61,4 +61,4 @@ The `update-user` endpoint is designed to securely update user details:
 
 By enforcing these rules, the system ensures user data integrity while allowing controlled updates. Developers should handle permissions and error responses appropriately in their implementations.
 
-[BACK](main-docs.md)
+[BACK](Home)
