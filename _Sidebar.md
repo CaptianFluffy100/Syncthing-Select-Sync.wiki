@@ -16,5 +16,5 @@
 
 - [User Allowed Folders API](Get_Allowed_Folders)
 
-#### FOLDER CRAWL
+#### FOLDER CRAWLING
 - [Get Folder Items](Get_SSSS_Itmes)
