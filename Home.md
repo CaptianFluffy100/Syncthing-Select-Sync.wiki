@@ -2,7 +2,7 @@
 
 Welcome to the API documentation for Syncthing Select Sync. Below are links to the specific API endpoints that are available:
 
-- [Client Connection](Client Connection)  
+- [Client Connection](Client Connection.md)  
   Learn how the client handles session cookies and maintains a connection with the server.
 
 - [Login](login.md)  
