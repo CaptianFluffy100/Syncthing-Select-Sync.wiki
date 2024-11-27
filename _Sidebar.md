@@ -18,4 +18,5 @@ Welcome to the API documentation for Syncthing Select Sync. Below are links to t
 
 - [User Allowed Folders API](Get_Allowed_Folders)
 
+#### FOLDER CRAWL
 - [Get Folder Items](Get_SSSS_Itmes)
