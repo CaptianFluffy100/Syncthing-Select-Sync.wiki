@@ -1,7 +1,5 @@
 # Syncthing Select Sync API Documentation
 
-Welcome to the API documentation for Syncthing Select Sync. Below are links to the specific API endpoints that are available:
-
 - [Client Connection](Client_Connection)
 
 ## API
